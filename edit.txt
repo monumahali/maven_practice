@@ -1,5 +1,9 @@
 dhjaknm
 
+<<<<<<< HEAD
 commit 2 changes
 
 rebase changes main
+=======
+commit 1 changes
+>>>>>>> e621fea (commit 1)
